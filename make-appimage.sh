@@ -11,9 +11,10 @@ export ICON=/usr/share/icons/hicolor/256x256/apps/ai.storyteller.soundcraft.png
 export DESKTOP=/usr/share/applications/ai.storyteller.soundcraft.desktop
 export DEPLOY_OPENGL=1
 export DEPLOY_PULSE=1
+export WITH_ZENITY_RS=1
 
 # Deploy dependencies
-quick-sharun /usr/bin/soundcraft /usr/bin/soundcraft-cli /usr/bin/zenity
+quick-sharun /usr/bin/soundcraft /usr/bin/soundcraft-cli
 
 # Turn AppDir into AppImage
 quick-sharun --make-appimage
